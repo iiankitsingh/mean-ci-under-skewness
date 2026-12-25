@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#172b3a}.title{font-size:25px;font-weight:700}.subtitle{font-size:14px}.panel{font-size:18px;font-weight:700}.tick{font-size:13px}.note{font-size:12px;fill:#52616d}</style>
+<text x="55" y="40" class="title">Coverage of 95% mean confidence intervals</text>
+<text x="55" y="65" class="subtitle">2,000 Monte Carlo samples per scenario; percentile bootstrap with 999 resamples</text>
+<text x="260.0" y="105" text-anchor="middle" class="panel">Standard normal</text>
+<line x1="80" y1="365.00" x2="440" y2="365.00" stroke="#d8e0e5"/>
+<text x="68" y="369.00" text-anchor="end" class="tick">80%</text>
+<line x1="80" y1="298.33" x2="440" y2="298.33" stroke="#d8e0e5"/>
+<text x="68" y="302.33" text-anchor="end" class="tick">85%</text>
+<line x1="80" y1="231.67" x2="440" y2="231.67" stroke="#d8e0e5"/>
+<text x="68" y="235.67" text-anchor="end" class="tick">90%</text>
+<line x1="80" y1="165.00" x2="440" y2="165.00" stroke="#d8e0e5"/>
+<text x="68" y="169.00" text-anchor="end" class="tick">95%</text>
+<line x1="80" y1="165.00" x2="440" y2="165.00" stroke="#455561" stroke-dasharray="6 4" stroke-width="1.5"/>
+<line x1="80" y1="405" x2="440" y2="405" stroke="#81939f"/>
+<text x="125" y="429" text-anchor="middle" class="tick">10</text>
+<text x="260" y="429" text-anchor="middle" class="tick">30</text>
+<text x="395" y="429" text-anchor="middle" class="tick">100</text>
+<text x="260.0" y="452" text-anchor="middle" class="tick">Sample size n</text>
+<polyline points="117.00,169.00 252.00,178.33 387.00,159.67" fill="none" stroke="#0072B5" stroke-width="2"/>
+<path d="M 117 155.91 V 182.09 M 112 155.91 H 122 M 112 182.09 H 122" fill="none" stroke="#0072B5" stroke-width="1.5"/>
+<circle cx="117" cy="169.00" r="4.5" fill="#0072B5" stroke="white"/>
+<path d="M 252 164.46 V 192.21 M 247 164.46 H 257 M 247 192.21 H 257" fill="none" stroke="#0072B5" stroke-width="1.5"/>
+<circle cx="252" cy="178.33" r="4.5" fill="#0072B5" stroke="white"/>
+<path d="M 387 147.43 V 171.91 M 382 147.43 H 392 M 382 171.91 H 392" fill="none" stroke="#0072B5" stroke-width="1.5"/>
+<circle cx="387" cy="159.67" r="4.5" fill="#0072B5" stroke="white"/>
+<polyline points="133.00,243.67 268.00,197.00 403.00,169.00" fill="none" stroke="#B65322" stroke-width="2"/>
+<path d="M 133 225.46 V 261.88 M 128 225.46 H 138 M 128 261.88 H 138" fill="none" stroke="#B65322" stroke-width="1.5"/>
+<circle cx="133" cy="243.67" r="4.5" fill="#B65322" stroke="white"/>
+<path d="M 268 181.70 V 212.30 M 263 181.70 H 273 M 263 212.30 H 273" fill="none" stroke="#B65322" stroke-width="1.5"/>
+<circle cx="268" cy="197.00" r="4.5" fill="#B65322" stroke="white"/>
+<path d="M 403 155.91 V 182.09 M 398 155.91 H 408 M 398 182.09 H 408" fill="none" stroke="#B65322" stroke-width="1.5"/>
+<circle cx="403" cy="169.00" r="4.5" fill="#B65322" stroke="white"/>
+<text x="740.0" y="105" text-anchor="middle" class="panel">Lognormal (log SD = 1)</text>
+<line x1="560" y1="365.00" x2="920" y2="365.00" stroke="#d8e0e5"/>
+<text x="548" y="369.00" text-anchor="end" class="tick">80%</text>
+<line x1="560" y1="298.33" x2="920" y2="298.33" stroke="#d8e0e5"/>
+<text x="548" y="302.33" text-anchor="end" class="tick">85%</text>
+<line x1="560" y1="231.67" x2="920" y2="231.67" stroke="#d8e0e5"/>
+<text x="548" y="235.67" text-anchor="end" class="tick">90%</text>
+<line x1="560" y1="165.00" x2="920" y2="165.00" stroke="#d8e0e5"/>
+<text x="548" y="169.00" text-anchor="end" class="tick">95%</text>
+<line x1="560" y1="165.00" x2="920" y2="165.00" stroke="#455561" stroke-dasharray="6 4" stroke-width="1.5"/>
+<line x1="560" y1="405" x2="920" y2="405" stroke="#81939f"/>
+<text x="605" y="429" text-anchor="middle" class="tick">10</text>
+<text x="740" y="429" text-anchor="middle" class="tick">30</text>
+<text x="875" y="429" text-anchor="middle" class="tick">100</text>
+<text x="740.0" y="452" text-anchor="middle" class="tick">Sample size n</text>
+<polyline points="597.00,305.67 732.00,263.67 867.00,202.33" fill="none" stroke="#0072B5" stroke-width="2"/>
+<path d="M 597 284.49 V 326.84 M 592 284.49 H 602 M 592 326.84 H 602" fill="none" stroke="#0072B5" stroke-width="1.5"/>
+<circle cx="597" cy="305.67" r="4.5" fill="#0072B5" stroke="white"/>
+<path d="M 732 244.41 V 282.93 M 727 244.41 H 737 M 727 282.93 H 737" fill="none" stroke="#0072B5" stroke-width="1.5"/>
+<circle cx="732" cy="263.67" r="4.5" fill="#0072B5" stroke="white"/>
+<path d="M 867 186.66 V 218.00 M 862 186.66 H 872 M 862 218.00 H 872" fill="none" stroke="#0072B5" stroke-width="1.5"/>
+<circle cx="867" cy="202.33" r="4.5" fill="#0072B5" stroke="white"/>
+<polyline points="613.00,355.00 748.00,275.67 883.00,199.67" fill="none" stroke="#B65322" stroke-width="2"/>
+<path d="M 613 331.96 V 378.04 M 608 331.96 H 618 M 608 378.04 H 618" fill="none" stroke="#B65322" stroke-width="1.5"/>
+<circle cx="613" cy="355.00" r="4.5" fill="#B65322" stroke="white"/>
+<path d="M 748 255.82 V 295.51 M 743 255.82 H 753 M 743 295.51 H 753" fill="none" stroke="#B65322" stroke-width="1.5"/>
+<circle cx="748" cy="275.67" r="4.5" fill="#B65322" stroke="white"/>
+<path d="M 883 184.18 V 215.15 M 878 184.18 H 888 M 878 215.15 H 888" fill="none" stroke="#B65322" stroke-width="1.5"/>
+<circle cx="883" cy="199.67" r="4.5" fill="#B65322" stroke="white"/>
+<line x1="90" y1="476" x2="112" y2="476" stroke="#0072B5" stroke-width="3"/>
+<circle cx="101" cy="476" r="4" fill="#0072B5"/>
+<text x="120" y="481" class="tick">Student-t</text>
+<line x1="270" y1="476" x2="292" y2="476" stroke="#B65322" stroke-width="3"/>
+<circle cx="281" cy="476" r="4" fill="#B65322"/>
+<text x="300" y="481" class="tick">Percentile bootstrap</text>
+<line x1="500" y1="476" x2="530" y2="476" stroke="#455561" stroke-dasharray="6 4" stroke-width="1.5"/>
+<text x="540" y="481" class="tick">Nominal 95%</text>
+<text x="80" y="507" class="note">Whiskers: empirical coverage ± 1.96 Monte Carlo SE, pointwise and approximate. Vertical scale starts at 77%.</text>
+</svg>

@@ -1,0 +1,13 @@
+Local validation (Apple Silicon macOS, Python 3.12.15, NumPy 2.5.5, SciPy 1.18.1)
+- Eight unit tests passed.
+- Full pre-specified run completed: 2,000 independent observed samples per scenario,
+  six scenarios, 999 bootstrap resamples per observed sample, 24,000 interval rows.
+- Wall clock measured by /usr/bin/time -p: 4.80 seconds, with
+  OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1.
+- Standard-library independent audit passed for row uniqueness, coverage,
+  interval lengths, summaries and paired differences.
+- Full deterministic replay matched all CSV and metadata bytes exactly; the replay
+  was an integrity check with the identical seed and protocol, not a replacement
+  run or selection of favorable results.
+- SVG XML parsed successfully.
+- No external datasets, network APIs, personal data or paid resources used.

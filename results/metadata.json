@@ -1,0 +1,29 @@
+{
+  "master_seed": 20261226,
+  "generator": "numpy.random.Generator(PCG64)",
+  "seed_scheme": "SeedSequence([master_seed, population_id, n]).spawn(2)",
+  "population_ids": {
+    "normal": 1,
+    "lognormal": 2
+  },
+  "true_means": {
+    "normal": 0.0,
+    "lognormal": 1.6487212707001282
+  },
+  "sample_sizes": [
+    10,
+    30,
+    100
+  ],
+  "repetitions": 2000,
+  "bootstrap_resamples": 999,
+  "bootstrap_batch": 20,
+  "nominal_coverage": 0.95,
+  "quantile_method": "linear",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "python": "3.12.15",
+  "platform": "Darwin",
+  "machine": "arm64",
+  "results_rows": 24000
+}
