@@ -1,0 +1,1 @@
+132000 raw intervals, 66 summaries, 54 paired differences, 132 independently regenerated intervals; max numerical discrepancy 1.78e-15.

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 485" font-family="sans-serif">
+<rect width="900" height="485" fill="white"/>
+<text x="450" y="32" text-anchor="middle" font-size="20" font-weight="bold">95% mean interval coverage under stationary dependence</text>
+<text x="450" y="53" text-anchor="middle" font-size="13">n=240; 2,000 paired series per scenario; known Gaussian covariance is an infeasible oracle</text>
+<text x="240.0" y="77" text-anchor="middle" font-weight="bold">Gaussian</text>
+<line x1="65" x2="415" y1="368" y2="368" stroke="#ddd"/>
+<text x="57" y="372" font-size="11" text-anchor="end">0%</text>
+<line x1="65" x2="415" y1="298.0" y2="298.0" stroke="#ddd"/>
+<text x="57" y="302.0" font-size="11" text-anchor="end">25%</text>
+<line x1="65" x2="415" y1="228.0" y2="228.0" stroke="#ddd"/>
+<text x="57" y="232.0" font-size="11" text-anchor="end">50%</text>
+<line x1="65" x2="415" y1="158.0" y2="158.0" stroke="#ddd"/>
+<text x="57" y="162.0" font-size="11" text-anchor="end">75%</text>
+<line x1="65" x2="415" y1="102.00000000000001" y2="102.00000000000001" stroke="#ddd" stroke-dasharray="4 4"/>
+<text x="57" y="106.00000000000001" font-size="11" text-anchor="end">95%</text>
+<line x1="65" x2="415" y1="88" y2="88" stroke="#ddd"/>
+<text x="57" y="92" font-size="11" text-anchor="end">100%</text>
+<text x="65.0" y="385" text-anchor="middle" font-size="12">0</text>
+<text x="259.44444444444446" y="385" text-anchor="middle" font-size="12">0.5</text>
+<text x="415.0" y="385" text-anchor="middle" font-size="12">0.9</text>
+<text x="240.0" y="403" text-anchor="middle" font-size="12">Latent AR(1) phi</text>
+<polyline points="65.000,102.000 259.444,159.260 415.000,273.080" stroke="#C44E52" stroke-width="2.5" fill="none"/>
+<circle cx="65.000" cy="102.000" r="4" fill="#C44E52"/>
+<circle cx="259.444" cy="159.260" r="4" fill="#C44E52"/>
+<circle cx="415.000" cy="273.080" r="4" fill="#C44E52"/>
+<polyline points="65.000,104.380 259.444,110.820 415.000,179.280" stroke="#4C72B0" stroke-width="2.5" fill="none"/>
+<circle cx="65.000" cy="104.380" r="4" fill="#4C72B0"/>
+<circle cx="259.444" cy="110.820" r="4" fill="#4C72B0"/>
+<circle cx="415.000" cy="179.280" r="4" fill="#4C72B0"/>
+<polyline points="65.000,107.040 259.444,109.140 415.000,151.140" stroke="#227D45" stroke-width="2.5" fill="none"/>
+<circle cx="65.000" cy="107.040" r="4" fill="#227D45"/>
+<circle cx="259.444" cy="109.140" r="4" fill="#227D45"/>
+<circle cx="415.000" cy="151.140" r="4" fill="#227D45"/>
+<polyline points="65.000,105.640 259.444,112.220 415.000,182.500" stroke="#8172B3" stroke-width="2.5" fill="none"/>
+<circle cx="65.000" cy="105.640" r="4" fill="#8172B3"/>
+<circle cx="259.444" cy="112.220" r="4" fill="#8172B3"/>
+<circle cx="415.000" cy="182.500" r="4" fill="#8172B3"/>
+<polyline points="65.000,110.400 259.444,110.960 415.000,154.640" stroke="#CC8A20" stroke-width="2.5" fill="none"/>
+<circle cx="65.000" cy="110.400" r="4" fill="#CC8A20"/>
+<circle cx="259.444" cy="110.960" r="4" fill="#CC8A20"/>
+<circle cx="415.000" cy="154.640" r="4" fill="#CC8A20"/>
+<polyline points="65.000,102.140 259.444,101.580 415.000,103.120" stroke="#444444" stroke-width="2.5" fill="none"/>
+<circle cx="65.000" cy="102.140" r="4" fill="#444444"/>
+<circle cx="259.444" cy="101.580" r="4" fill="#444444"/>
+<circle cx="415.000" cy="103.120" r="4" fill="#444444"/>
+<text x="680.0" y="77" text-anchor="middle" font-weight="bold">Lognormal</text>
+<line x1="505" x2="855" y1="368" y2="368" stroke="#ddd"/>
+<text x="497" y="372" font-size="11" text-anchor="end">0%</text>
+<line x1="505" x2="855" y1="298.0" y2="298.0" stroke="#ddd"/>
+<text x="497" y="302.0" font-size="11" text-anchor="end">25%</text>
+<line x1="505" x2="855" y1="228.0" y2="228.0" stroke="#ddd"/>
+<text x="497" y="232.0" font-size="11" text-anchor="end">50%</text>
+<line x1="505" x2="855" y1="158.0" y2="158.0" stroke="#ddd"/>
+<text x="497" y="162.0" font-size="11" text-anchor="end">75%</text>
+<line x1="505" x2="855" y1="102.00000000000001" y2="102.00000000000001" stroke="#ddd" stroke-dasharray="4 4"/>
+<text x="497" y="106.00000000000001" font-size="11" text-anchor="end">95%</text>
+<line x1="505" x2="855" y1="88" y2="88" stroke="#ddd"/>
+<text x="497" y="92" font-size="11" text-anchor="end">100%</text>
+<text x="505.0" y="385" text-anchor="middle" font-size="12">0</text>
+<text x="699.4444444444445" y="385" text-anchor="middle" font-size="12">0.5</text>
+<text x="855.0" y="385" text-anchor="middle" font-size="12">0.9</text>
+<text x="680.0" y="403" text-anchor="middle" font-size="12">Latent AR(1) phi</text>
+<polyline points="505.000,105.080 699.444,147.640 855.000,269.860" stroke="#C44E52" stroke-width="2.5" fill="none"/>
+<circle cx="505.000" cy="105.080" r="4" fill="#C44E52"/>
+<circle cx="699.444" cy="147.640" r="4" fill="#C44E52"/>
+<circle cx="855.000" cy="269.860" r="4" fill="#C44E52"/>
+<polyline points="505.000,106.900 699.444,115.300 855.000,182.920" stroke="#4C72B0" stroke-width="2.5" fill="none"/>
+<circle cx="505.000" cy="106.900" r="4" fill="#4C72B0"/>
+<circle cx="699.444" cy="115.300" r="4" fill="#4C72B0"/>
+<circle cx="855.000" cy="182.920" r="4" fill="#4C72B0"/>
+<polyline points="505.000,109.140 699.444,114.180 855.000,161.220" stroke="#227D45" stroke-width="2.5" fill="none"/>
+<circle cx="505.000" cy="109.140" r="4" fill="#227D45"/>
+<circle cx="699.444" cy="114.180" r="4" fill="#227D45"/>
+<circle cx="855.000" cy="161.220" r="4" fill="#227D45"/>
+<polyline points="505.000,107.320 699.444,117.400 855.000,188.800" stroke="#8172B3" stroke-width="2.5" fill="none"/>
+<circle cx="505.000" cy="107.320" r="4" fill="#8172B3"/>
+<circle cx="699.444" cy="117.400" r="4" fill="#8172B3"/>
+<circle cx="855.000" cy="188.800" r="4" fill="#8172B3"/>
+<polyline points="505.000,108.860 699.444,115.440 855.000,163.180" stroke="#CC8A20" stroke-width="2.5" fill="none"/>
+<circle cx="505.000" cy="108.860" r="4" fill="#CC8A20"/>
+<circle cx="699.444" cy="115.440" r="4" fill="#CC8A20"/>
+<circle cx="855.000" cy="163.180" r="4" fill="#CC8A20"/>
+<line x1="43" x2="75" y1="430" y2="430" stroke="#C44E52" stroke-width="3"/>
+<text x="81" y="434" font-size="12">IID t</text>
+<line x1="333" x2="365" y1="430" y2="430" stroke="#4C72B0" stroke-width="3"/>
+<text x="371" y="434" font-size="12">HAC 7</text>
+<line x1="623" x2="655" y1="430" y2="430" stroke="#227D45" stroke-width="3"/>
+<text x="661" y="434" font-size="12">HAC 14</text>
+<line x1="43" x2="75" y1="454" y2="454" stroke="#8172B3" stroke-width="3"/>
+<text x="81" y="458" font-size="12">CBB 7</text>
+<line x1="333" x2="365" y1="454" y2="454" stroke="#CC8A20" stroke-width="3"/>
+<text x="371" y="458" font-size="12">CBB 14</text>
+<line x1="623" x2="655" y1="454" y2="454" stroke="#444444" stroke-width="3"/>
+<text x="661" y="458" font-size="12">Known covariance</text>
+</svg>

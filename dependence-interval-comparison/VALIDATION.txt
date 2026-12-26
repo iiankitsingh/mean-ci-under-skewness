@@ -1,0 +1,1 @@
+CPython 3.12.16 NumPy 2.3.5 SciPy 1.17.0; 7 tests passed; 132000 raw records, 66 summaries, 54 paired differences, 132 independently regenerated intervals; max discrepancy 1.78e-15; two full runs plus figure byte-identical.

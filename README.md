@@ -78,3 +78,7 @@ The documented run used macOS arm64, Python 3.12.15, NumPy 2.5.5 and SciPy 1.18.
 ## Attribution
 
 Prepared with automated statistical coding assistance; this is a private research artifact, not a peer-reviewed publication.
+
+### Follow-up: serial dependence and interval coverage
+
+[Stationary AR(1) interval comparison](dependence-interval-comparison/README.md) compares IID t, Bartlett HAC, circular block bootstrap and exact Gaussian known-covariance intervals in 24,000 analyzed synthetic series (132,000 intervals). Strongly correlated Gaussian n=240: naive 33.90%, longer HAC 77.45%, longer block bootstrap 76.20%, analytic oracle 94.60% coverage. Seven tests, independent record audit and Mac replay verified; roundoff-only numeric differences documented. Fixed simulated settings, not a universal inference recommendation.
