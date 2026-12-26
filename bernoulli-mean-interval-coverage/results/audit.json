@@ -1,0 +1,9 @@
+{
+  "coverage_checks": 20140,
+  "exact_mass_conservation_checks": 4028,
+  "grid_points": 1007,
+  "interval_membership_checks": 2235540,
+  "max_absolute_expected_length_symmetry_delta": 3.3306690738754696e-16,
+  "max_absolute_pmf_coverage_delta": 1.426636586643326e-14,
+  "numpy": "2.3.5"
+}
