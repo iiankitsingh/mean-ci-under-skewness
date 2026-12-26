@@ -1,0 +1,5 @@
+Five unit tests passed before outcome computation. Frozen source, protocol and test manifest intact. Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0, CPU with 1 numerical thread. Two full deterministic Monte Carlo runs (9,000 datasets each) reproduced every output byte (including raw npz, interval and summary CSVs, targets and contrasts).
+PASS: exact finite-binomial population targets; 9000 independent sample seeds and all retained trial bits; 45000 CIs; all summaries and contrasts.
+PASS: exact finite-binomial population targets; 9000 independent sample seeds and all retained trial bits; 45000 CIs; all summaries and contrasts.
+Exact raw intervals.csv SHA256: ce0a222ea663f4bbb05057bb251c3c0db3fe63b159e10a8d688696f48ecc1c9e
+Deterministic gzip mtime=0 round-trip verified. SVG parsed valid XML; identical figure generated from both summaries. No real benchmark inference; all data synthetic; no external contribution/affiliation claim.

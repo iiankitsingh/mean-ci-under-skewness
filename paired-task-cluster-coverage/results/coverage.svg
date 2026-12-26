@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" role="img" aria-labelledby="ttl desc"><title id="ttl">Paired benchmark coverage and target mismatch</title><desc id="desc">Nominal 95 percent intervals for 89 tasks, each five trials; exact population estimands for three synthetic measurement models.</desc><rect width="1120" height="560" fill="white"/><g font-family="Arial,sans-serif" fill="#172b3b">
+<text x="30" y="43" font-size="26" font-weight="bold">Clustering fixes coverage; it cannot fix the estimand</text>
+<text x="30" y="73" font-size="15">89 tasks × 5 trials · 1,500 synthetic datasets per scenario · 95% nominal</text>
+<text x="35" y="112" font-size="18" font-weight="bold">Coverage of each method’s actual target</text>
+<text x="675" y="112" font-size="18" font-weight="bold">Exact population difference A−B (pp)</text>
+<path d="M55 400 H620" stroke="#e0e6eb"/><text x="49" y="404" font-size="11" text-anchor="end">70%</text>
+<path d="M55 360 H620" stroke="#e0e6eb"/><text x="49" y="364" font-size="11" text-anchor="end">75%</text>
+<path d="M55 320 H620" stroke="#e0e6eb"/><text x="49" y="324" font-size="11" text-anchor="end">80%</text>
+<path d="M55 280 H620" stroke="#e0e6eb"/><text x="49" y="284" font-size="11" text-anchor="end">85%</text>
+<path d="M55 240 H620" stroke="#e0e6eb"/><text x="49" y="244" font-size="11" text-anchor="end">90%</text>
+<path d="M55 200 H620" stroke="#e0e6eb"/><text x="49" y="204" font-size="11" text-anchor="end">95%</text>
+<path d="M55 160 H620" stroke="#e0e6eb"/><text x="49" y="164" font-size="11" text-anchor="end">100%</text>
+<path d="M55 200 H620" stroke="#cf7e2a" stroke-dasharray="5 3" stroke-width="1.5"/>
+<rect x="85" y="282.13" width="24" height="117.87" fill="#a9b2bc"/><text x="97" y="278.13" font-size="10" text-anchor="middle">84.7</text>
+<rect x="114" y="308.27" width="24" height="91.73" fill="#7b92ae"/><text x="126" y="304.27" font-size="10" text-anchor="middle">81.5</text>
+<rect x="143" y="197.87" width="24" height="202.13" fill="#0b9e85"/><text x="155" y="193.87" font-size="10" text-anchor="middle">95.3</text>
+<rect x="172" y="201.07" width="24" height="198.93" fill="#2977b1"/><text x="184" y="197.07" font-size="10" text-anchor="middle">94.9</text>
+<rect x="201" y="195.73" width="24" height="204.27" fill="#e8a545"/><text x="213" y="191.73" font-size="10" text-anchor="middle">95.5</text>
+<text x="154" y="424" font-size="12" text-anchor="middle">Random 3%</text>
+<rect x="273" y="285.33" width="24" height="114.67" fill="#a9b2bc"/><text x="285" y="281.33" font-size="10" text-anchor="middle">84.3</text>
+<rect x="302" y="311.47" width="24" height="88.53" fill="#7b92ae"/><text x="314" y="307.47" font-size="10" text-anchor="middle">81.1</text>
+<rect x="331" y="200.00" width="24" height="200.00" fill="#0b9e85"/><text x="343" y="196.00" font-size="10" text-anchor="middle">95.0</text>
+<rect x="360" y="208.53" width="24" height="191.47" fill="#2977b1"/><text x="372" y="204.53" font-size="10" text-anchor="middle">93.9</text>
+<rect x="389" y="202.67" width="24" height="197.33" fill="#e8a545"/><text x="401" y="198.67" font-size="10" text-anchor="middle">94.7</text>
+<text x="342" y="424" font-size="12" text-anchor="middle">Differential 3.5%</text>
+<rect x="461" y="261.33" width="24" height="138.67" fill="#a9b2bc"/><text x="473" y="257.33" font-size="10" text-anchor="middle">87.3</text>
+<rect x="490" y="276.80" width="24" height="123.20" fill="#7b92ae"/><text x="502" y="272.80" font-size="10" text-anchor="middle">85.4</text>
+<rect x="519" y="198.40" width="24" height="201.60" fill="#0b9e85"/><text x="531" y="194.40" font-size="10" text-anchor="middle">95.2</text>
+<rect x="548" y="202.67" width="24" height="197.33" fill="#2977b1"/><text x="560" y="198.67" font-size="10" text-anchor="middle">94.7</text>
+<rect x="577" y="193.60" width="24" height="206.40" fill="#e8a545"/><text x="589" y="189.60" font-size="10" text-anchor="middle">95.8</text>
+<text x="530" y="424" font-size="12" text-anchor="middle">Stress 18.5%</text>
+<rect x="55" y="450" width="14" height="12" fill="#a9b2bc"/><text x="75" y="461" font-size="12">Independent trial</text>
+<rect x="238" y="450" width="14" height="12" fill="#7b92ae"/><text x="258" y="461" font-size="12">Attempt Welch</text>
+<rect x="421" y="450" width="14" height="12" fill="#0b9e85"/><text x="441" y="461" font-size="12">Paired cluster t</text>
+<rect x="55" y="474" width="14" height="12" fill="#2977b1"/><text x="75" y="485" font-size="12">Paired bootstrap</text>
+<rect x="238" y="474" width="14" height="12" fill="#e8a545"/><text x="258" y="485" font-size="12">Equal-task t</text>
+<line x1="940" y1="137" x2="940" y2="412" stroke="#637487"/>
+<text x="675" y="163" font-size="13">Random 3%</text>
+<rect x="940.000" y="172" width="15.500" height="15" fill="#2977b1"/><text x="960.500" y="184" text-anchor="start" font-size="11">+0.50</text>
+<rect x="940.000" y="197" width="15.500" height="15" fill="#e8a545"/><text x="960.500" y="209" text-anchor="start" font-size="11">+0.50</text>
+<text x="675" y="251" font-size="13">Differential 3.5%</text>
+<rect x="924.420" y="260" width="15.580" height="15" fill="#2977b1"/><text x="920.420" y="272" text-anchor="end" font-size="11">-0.50</text>
+<rect x="940.000" y="285" width="15.500" height="15" fill="#e8a545"/><text x="960.500" y="297" text-anchor="start" font-size="11">+0.50</text>
+<text x="675" y="339" font-size="13">Stress 18.5%</text>
+<rect x="722.243" y="348" width="217.757" height="15" fill="#2977b1"/><text x="718.243" y="360" text-anchor="end" font-size="11">-7.02</text>
+<rect x="940.000" y="373" width="15.500" height="15" fill="#e8a545"/><text x="960.500" y="385" text-anchor="start" font-size="11">+0.50</text>
+<rect x="678" y="435" width="14" height="12" fill="#2977b1"/><text x="698" y="446" font-size="12">Common measured-trial ratio</text><rect x="678" y="460" width="14" height="12" fill="#e8a545"/><text x="698" y="471" font-size="12">Full equal-task difference</text>
+<text x="30" y="530" font-size="13" fill="#526479">Synthetic simulation only. Equal-task t uses a different target under differential dropout. Stress intentionally exceeds a typical failure budget.</text></g></svg>
