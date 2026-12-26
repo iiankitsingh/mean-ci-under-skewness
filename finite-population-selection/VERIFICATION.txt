@@ -1,0 +1,6 @@
+7 unit tests pass.
+Independent audit PASS: 40,000 grouped-count samples, 280,000 interval reconstructions, 28 summary rows, four exact rational design moments and independent FFT-convolved binomial lattice coverage checks.
+Two complete runs:
+counts.csv: OK
+summary.csv: OK
+analytic.csv: OK

@@ -82,3 +82,7 @@ Prepared with automated statistical coding assistance; this is a private researc
 ### Follow-up: serial dependence and interval coverage
 
 [Stationary AR(1) interval comparison](dependence-interval-comparison/README.md) compares IID t, Bartlett HAC, circular block bootstrap and exact Gaussian known-covariance intervals in 24,000 analyzed synthetic series (132,000 intervals). Strongly correlated Gaussian n=240: naive 33.90%, longer HAC 77.45%, longer block bootstrap 76.20%, analytic oracle 94.60% coverage. Seven tests, independent record audit and Mac replay verified; roundoff-only numeric differences documented. Fixed simulated settings, not a universal inference recommendation.
+
+### Follow-up: unequal-probability observation
+
+[Finite-population selection](finite-population-selection/README.md) evaluates 40,000 synthetic grouped sample vectors and 280,000 independently reconstructed intervals across four fixed known-probability designs. Exact HT moments, independent binomial lattice checks, seven tests and Mac replay passed; numerical output variations were roundoff only. Oracle inclusion assumptions are not available in general, deterministic bounds are not nominal confidence intervals, and no real survey or policy inference is claimed.
