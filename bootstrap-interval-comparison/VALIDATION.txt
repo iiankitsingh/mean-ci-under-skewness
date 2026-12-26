@@ -1,0 +1,4 @@
+Python 3.12, NumPy 2.5.5, SciPy 1.18.1, macOS arm64, single-thread limits.
+60,000 records, 30 summaries, 30 paired comparisons independently recomputed using Python standard library.
+6 tests passed, including independent exhaustive 256-resample fixture with direct jackknife acceleration and standard-library normal CDF.
+Two default protocol runs produced byte-identical CSVs. All five methods valid in every observed dataset; no dropped t draws/clipped BCa ranks in run.

@@ -2,6 +2,10 @@
 
 A reproducible, fixed-seed Monte Carlo study. The goal is to quantify how a classical Student-t mean interval and a nonparametric percentile-bootstrap mean interval behave on the same samples. This is an educational empirical comparison, not a new statistical method or a claim of universal superiority.
 
+## Follow-up studies
+
+- [Bootstrap interval comparison](bootstrap-interval-comparison/README.md): 60,000 interval records comparing five methods, including bootstrap-t and BCa, on fresh paired observations.
+
 ## Research question and protocol
 
 Can standard nominal 95% intervals for the arithmetic mean retain coverage when the population is skewed and sample size is small?
