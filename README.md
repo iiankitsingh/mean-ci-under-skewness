@@ -101,3 +101,7 @@ Prepared with automated statistical coding assistance; this is a private researc
 ### Follow-up: unequal-probability observation
 
 [Finite-population selection](finite-population-selection/README.md) evaluates 40,000 synthetic grouped sample vectors and 280,000 independently reconstructed intervals across four fixed known-probability designs. Exact HT moments, independent binomial lattice checks, seven tests and Mac replay passed; numerical output variations were roundoff only. Oracle inclusion assumptions are not available in general, deterministic bounds are not nominal confidence intervals, and no real survey or policy inference is claimed.
+
+### Follow-up: simultaneous coverage of correlated normal means
+
+[Simultaneous family coverage](simultaneous-family-coverage/README.md) compares nominal marginal, Bonferroni and Šidák Student-t intervals over 180,000 fixed synthetic Gaussian datasets with 2, 5 or 10 correlated outcomes. Ten independent outcomes achieved 59.710% ordinary family coverage despite 94.961% marginal coverage; adjusted family coverage was 95.030% and 94.930%, at wider individual intervals. Five controls, independent 540,000 family-method decisions and 3,060,000 marginal-method decisions, nine theoretical independence controls and byte-identical full Linux and Apple M1 replay. Fixed educational simulation only, no universal or applied decision claim.
