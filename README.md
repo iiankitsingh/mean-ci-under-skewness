@@ -65,6 +65,21 @@ python make_plot.py
 
 The documented run used macOS arm64, Python 3.12.15, NumPy 2.5.5 and SciPy 1.18.1. The simulation took about 4.8 seconds wall-clock under single-thread limits; results were audited from raw rows. Environment metadata is recorded in `results/metadata.json`. Results should reproduce in the specified versions; floating-point libraries and platform math can differ at negligible precision. Small alternate configurations are available via `--reps`, `--resamples`, `--seed`, and `--batch`; audit.py is tailored to the protocol defaults. The standalone `t_interval(x, alpha)` helper also accepts non-protocol confidence levels where its Student-t upper-tail probability and finite interval can be resolved numerically. It uses the direct survival quantile for those levels rather than subtracting a tiny tail from one; unresolved numerical tails are rejected explicitly. Constant samples retain point intervals. The protocol's nominal 0.05 calculation and frozen simulation results are unchanged. The historical SHA256SUMS preserves the [original study snapshot](https://github.com/iiankitsingh/mean-ci-under-skewness/tree/49a4409abb79edcddd2239aefb42a1c2fbbf1c63); subsequent helper/tests and follow-up README changes do not rewrite that manifest.
 
+### Optional strict saved-report audit
+
+For the original fixed protocol, check the archived result tables without rerunning the simulation or modifying any result files (standard-library Python 3.12 only):
+
+```bash
+python3 audit_strict.py
+python3 -m unittest -v test_audit_strict.py
+```
+
+This adds exact unique population × sample-size × method × replicate coverage (24,000 interval records, 12 distinct summary groups and six distinct paired groups), checks the known normal/lognormal arithmetic means, paired repetition counts, and fixed protocol metadata, and then runs the unchanged original independent numerical audit. Use `--results /path/to/fresh-output` to check a separate complete fixed-protocol replay. The fixed lognormal mean permits one floating-point ULP to accommodate platform rounding of `exp(0.5)`; normal mean must equal zero. The original audit's numerical tolerances remain unchanged. Python `-O` is not supported by this check. Eleven regression tests include incomplete/duplicate group tables, incorrect means/repetitions/metadata and an unchanged numerical-error check. Temporary test copies only; historical `SHA256SUMS`, original audit and frozen results remain unchanged.
+
+This proves report consistency with the preset keys and independent reported arithmetic, not the authenticity of saved observations, bitwise equivalence of different numerical libraries/platforms, or fresh simulation replication. The original snapshot manifest still refers to its historical Git commit linked above. A Linux Python 3.12.16 replay using the pinned NumPy/SciPy versions passed with identical group IDs, replicate IDs and coverage flags, numerical differences at most approximately 7.11e-15 and only platform/interpreter metadata differences; it was not byte-identical to the frozen Mac results.
+
+**Independent Mac check (27 December 2026):** all 11 strict audit regressions and 10 current simulation tests passed. A full separate 24,000-interval replay in the pinned Apple silicon environment passed the strict audit and matched all three archived CSV files and metadata byte-for-byte. All 13 original manifest entries were verified at the original Git commit; the historical results, protocol, and numerical audit remain unchanged.
+
 ## Project files
 
 - `PROTOCOL.md`: design fixed before simulation.
