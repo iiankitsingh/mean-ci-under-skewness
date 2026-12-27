@@ -25,6 +25,40 @@ class SimulationTests(unittest.TestCase):
         np.testing.assert_array_equal(t_interval(x), [[7, 7], [7, 7]])
         np.testing.assert_array_equal(bootstrap_interval(x, np.random.default_rng(4), 99), [[7, 7], [7, 7]])
 
+    def test_small_alpha_matches_analytic_cauchy_tail(self):
+        # df=1 Student-t has a Cauchy tail. For [0,2], standard error is 1.
+        x = np.array([[0.0, 2.0], [7.0, 7.0]])
+        for alpha in (0.01, 1e-15, 1e-16, 1e-20, 1e-50):
+            expected = 1 / math.tan(math.pi * alpha / 2)
+            actual = t_interval(x, alpha)
+            self.assertTrue(np.isfinite(actual).all())
+            self.assertTrue(math.isclose((actual[0,1]-actual[0,0])/2, expected, rel_tol=1e-12))
+            np.testing.assert_array_equal(actual[1], [7.0, 7.0])
+
+    def test_small_alpha_df9_tail_and_unresolved_probability(self):
+        x = np.arange(10, dtype=float).reshape(1,10)
+        se = x.std(ddof=1) / math.sqrt(x.shape[1])
+        for alpha in (1e-15, 1e-16, 1e-20, 1e-100):
+            actual = t_interval(x, alpha)
+            critical = (actual[0,1]-actual[0,0])/(2*se)
+            self.assertTrue(math.isclose(t.sf(critical,9),alpha/2,rel_tol=1e-7))
+        # Very remote but representable tail probabilities may be unresolved
+        # by a given numerical backend. Either certify the returned tail or
+        # explicitly reject it, never emit an infinite/NaN interval.
+        alpha = 1e-300
+        try:
+            remote = t_interval(x, alpha)
+        except ValueError as error:
+            self.assertIn("not numerically resolved", str(error))
+        else:
+            self.assertTrue(np.isfinite(remote).all())
+            critical = (remote[0,1]-remote[0,0])/(2*se)
+            self.assertTrue(math.isclose(t.sf(critical,9),alpha/2,rel_tol=1e-7))
+        with self.assertRaisesRegex(ValueError, "half-tail"):
+            t_interval(x, math.nextafter(0.0,1.0))
+        # A zero-variance row remains a point interval even at that level.
+        np.testing.assert_array_equal(t_interval(np.full((1,10),3.0),math.nextafter(0.0,1.0)),[[3,3]])
+
     def test_bootstrap_matches_independent_index_calculation(self):
         x = np.array([[0.0, 2.0, 5.0]])
         rng = np.random.default_rng(55)

@@ -34,13 +34,45 @@ def validate_sample(x: np.ndarray) -> np.ndarray:
 
 
 def t_interval(x: np.ndarray, alpha: float = 0.05) -> np.ndarray:
+    """Two-sided Student-t interval for 0 < alpha < 1.
+
+    Non-protocol levels use the upper-tail quantile directly. If that tail
+    or the resulting finite interval cannot be resolved numerically, raise
+    rather than returning an invalid interval.
+    """
     x = validate_sample(x)
     if not 0 < alpha < 1:
         raise ValueError("alpha must lie strictly between zero and one")
     n = x.shape[1]
-    center = x.mean(axis=1)
-    halfwidth = t.ppf(1 - alpha / 2, n - 1) * x.std(axis=1, ddof=1) / math.sqrt(n)
-    return np.column_stack((center - halfwidth, center + halfwidth))
+    if alpha == 0.05:
+        center = x.mean(axis=1)
+        # Preserve the exact nominal calculation used in the frozen study.
+        halfwidth = t.ppf(1 - alpha / 2, n - 1) * x.std(axis=1, ddof=1) / math.sqrt(n)
+        return np.column_stack((center - halfwidth, center + halfwidth))
+    constant = np.all(x == x[:, :1], axis=1)
+    if np.all(constant):
+        return np.column_stack((x[:, 0], x[:, 0]))
+    center = x[:, 0].copy()
+    scale = np.zeros(len(x))
+    center[~constant] = x[~constant].mean(axis=1)
+    scale[~constant] = x[~constant].std(axis=1, ddof=1)
+    if (not np.isfinite(center).all() or not np.isfinite(scale).all()
+            or np.any(scale[~constant] == 0)):
+        raise ValueError("Sample statistics are outside numerical range")
+    tail = alpha / 2
+    if tail == 0:
+        raise ValueError("alpha is too small to represent its half-tail probability")
+    critical = t.isf(tail, n - 1)
+    # The inverse survival function avoids cancellation in 1 - tail, but
+    # some extreme levels are still outside reliable numerical resolution.
+    if (not math.isfinite(critical) or critical < 0
+            or not math.isclose(t.sf(critical, n - 1), tail, rel_tol=1e-7, abs_tol=0)):
+        raise ValueError("Student-t critical tail is not numerically resolved")
+    halfwidth = critical * scale / math.sqrt(n)
+    result = np.column_stack((center - halfwidth, center + halfwidth))
+    if not np.isfinite(result).all():
+        raise ValueError("Student-t interval is outside numerical range")
+    return result
 
 
 def bootstrap_interval(
